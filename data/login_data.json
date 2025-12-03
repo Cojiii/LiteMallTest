@@ -1,0 +1,63 @@
+[
+  {
+    "desc": "登录成功",
+    "req_data":
+    {
+      "username": "user123",
+      "password": "user123"
+    },
+   "status_code": 200,
+   "errno": 0,
+   "errmsg": "成功"
+  },
+  {
+    "desc": "账号不存在",
+    "req_data":
+    {
+      "username": "aaa",
+      "password": "user123"
+    },
+   "status_code": 200,
+   "errno": 700,
+   "errmsg": "账号不存在"
+  },
+  {
+    "desc": "密码错误",
+    "req_data":
+    {
+      "username": "user123",
+      "password": "123"
+    },
+   "status_code": 200,
+   "errno": 700,
+   "errmsg": "账号密码不对"
+  },
+  {
+    "desc": "多参",
+    "req_data":
+    {
+      "username": "user123",
+      "password": "user123",
+      "code": "1234"
+    },
+   "status_code": 200,
+   "errno": 0,
+   "errmsg": "成功"
+  },
+  {
+    "desc": "少参-password",
+    "req_data": {
+      "username": "user123"
+    },
+    "status_code": 200,
+    "errno": 401,
+    "errmsg": "参数不对"
+  },
+  {
+    "desc": "无参",
+    "req_data": null,
+    "status_code": 200,
+    "errno": 402,
+    "errmsg": "参数值不对"
+  }
+]

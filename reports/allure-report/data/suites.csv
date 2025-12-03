@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","10","test_user_login[\u65e0\u53c2-None-200-402-\u53c2\u6570\u503c\u4e0d\u5bf9]","scripts","2025-12-03","passed","2025-12-03","TestLiteMallUserLoginParams","test_user_login_params","",""
+"","169","test_user_login[\u5bc6\u7801\u9519\u8bef-req_data2-200-700-\u8d26\u53f7\u5bc6\u7801\u4e0d\u5bf9]","scripts","2025-12-03","passed","2025-12-03","TestLiteMallUserLoginParams","test_user_login_params","",""
+"","229","test_user_login[\u767b\u5f55\u6210\u529f-req_data0-200-0-\u6210\u529f]","scripts","2025-12-03","passed","2025-12-03","TestLiteMallUserLoginParams","test_user_login_params","",""
+"","196","test_user_login[\u591a\u53c2-req_data3-200-0-\u6210\u529f]","scripts","2025-12-03","passed","2025-12-03","TestLiteMallUserLoginParams","test_user_login_params","",""
+"","9","test_user_login[\u8d26\u53f7\u4e0d\u5b58\u5728-req_data1-200-700-\u8d26\u53f7\u4e0d\u5b58\u5728]","scripts","2025-12-03","passed","2025-12-03","TestLiteMallUserLoginParams","test_user_login_params","",""
+"","13","test_user_login[\u5c11\u53c2-password-req_data4-200-401-\u53c2\u6570\u4e0d\u5bf9]","scripts","2025-12-03","passed","2025-12-03","TestLiteMallUserLoginParams","test_user_login_params","",""
